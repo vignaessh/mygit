@@ -1,14 +1,10 @@
-public class GFG{
+This is facebook
 
     public static void main(String[] args){
 
         int m = 9, n = 5;
 
         System.out.println("Before swapping: m = " + m + ", n = " + n);
- 
-        int temp = m;
-
-        m = n;
 
         n = temp;
  
